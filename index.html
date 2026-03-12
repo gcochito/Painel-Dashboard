@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+
+<meta charset="UTF-8">
+<title>EduStock</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<script src="https://unpkg.com/lucide@latest"></script>
+
+</head>
+
+<body>
+
+<!-- MENU LATERAL -->
+<nav class="menu">
+
+<h2 class="logo">
+<i data-lucide="box"></i>
+EduStock
+</h2>
+
+<ul>
+
+<li class="ativo">
+<i data-lucide="layout-dashboard"></i>
+Painel
+</li>
+
+<li>
+<i data-lucide="archive"></i>
+Inventário
+</li>
+
+<li>
+<i data-lucide="bar-chart-3"></i>
+Relatórios
+</li>
+
+<li>
+<i data-lucide="settings"></i>
+Configurações
+</li>
+
+</ul>
+
+<div class="suporte">
+
+<i data-lucide="help-circle"></i>
+Central de Ajuda
+
+</div>
+
+</nav>
+
+
+<!-- CONTEUDO -->
+<main>
+
+<header>
+
+<div class="pesquisa">
+
+<i data-lucide="search"></i>
+<input type="text" placeholder="Pesquisar inventário...">
+
+</div>
+
+<div class="usuario">
+
+<i data-lucide="bell" class="icone"></i>
+
+<img src="assets/aaaa.jpg" class="foto">
+
+<div>
+<p><strong>Administrador</strong></p>
+<p>Academia Santa Maria</p>
+</div>
+
+</div>
+
+</header>
+
+
+<section class="titulo">
+
+<div>
+
+<h1>Visão Geral do Inventário</h1>
+
+<p>
+Acompanhe e gerencie os ativos físicos do campus em todos os departamentos.
+</p>
+
+</div>
+
+<button class="botao">
+
+<i data-lucide="plus"></i>
+Adicionar Novo Item
+
+</button>
+
+</section>
+
+
+<!-- CARDS -->
+<section class="cards">
+
+<div class="card">
+
+<i data-lucide="clipboard"></i>
+
+<p>Total de Ativos</p>
+<h2>2,840</h2>
+
+</div>
+
+
+<div class="card">
+
+<i data-lucide="check-square"></i>
+
+<p>Itens em Uso</p>
+<h2>2,156</h2>
+
+</div>
+
+
+<div class="card alerta">
+
+<i data-lucide="wrench"></i>
+
+<p>Necessita Reparo</p>
+<h2>42</h2>
+
+</div>
+
+</section>
+
+
+<!-- TABELA -->
+<section class="tabela">
+
+<h3>Lista de Ativos</h3>
+
+<div class="filtros">
+
+<button class="ativo">Todos</button>
+<button>Mobiliário</button>
+<button>Tecnologia</button>
+
+</div>
+
+<table>
+
+<tr>
+<th>NOME DO ITEM</th>
+<th>CATEGORIA</th>
+<th>QUANTIDADE</th>
+<th>STATUS</th>
+<th>AÇÕES</th>
+</tr>
+
+
+<tr>
+
+<td>
+<i data-lucide="armchair"></i>
+Ergonomic Chair
+</td>
+
+<td>Mobiliário</td>
+
+<td>124</td>
+
+<td>
+<span class="status">Disponível</span>
+</td>
+
+<td>
+<i data-lucide="more-vertical"></i>
+</td>
+
+</tr>
+
+</table>
+
+
+<div class="paginacao">
+
+<p>Mostrando 1 a 4 de 2.840 resultados</p>
+
+<div>
+
+<button>Anterior</button>
+<button>Próximo</button>
+
+</div>
+
+</div>
+
+</section>
+
+</main>
+
+
+<script>
+lucide.createIcons();
+</script>
+
+</body>
+</html>
