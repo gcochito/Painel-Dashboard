@@ -1,0 +1,6 @@
+footer {
+    padding: 32px;
+    text-align: center;
+    color: var(--slate-500);
+    font-size: 14px;
+}
